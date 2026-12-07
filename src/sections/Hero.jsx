@@ -87,7 +87,8 @@ export const Hero = () => {
 
             {/* Social Links */}
             <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
-              <span className="text-sm text-muted-foreground">Follow me: </span>
+              <span className="text-secondary-foreground text-xl font-medium ">Follow me: </span>
+              
               {[
                 { icon: Github, href: "https://www.linkedin.com/in/aniket-gupta-84a203305" },
                 { icon: Linkedin, href: "https://github.com/anikegupta" },
