@@ -1,5 +1,5 @@
 import { Code2, Lightbulb, Rocket, Users } from "lucide-react";
-
+import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 const highlights = [
   {
     icon: Code2,
@@ -29,6 +29,22 @@ const highlights = [
 export const About = () => {
   return (
     <section id="about" className="py-20 relative overflow-hidden">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        {[...Array(30)].map((_, i) => (
+          <div
+            className="absolute w-1.5 h-1.5 rounded-full opacity-60"
+            style={{
+              backgroundColor: "#20B2A6",
+              left: `${Math.random() * 100}%`,
+              top: `${Math.random() * 100}%`,
+              animation: `slow-drift ${
+                15 + Math.random() * 20
+              }s ease-in-out infinite`,
+              animationDelay: `${Math.random() * 5}s`,
+            }}
+          />
+        ))}
+      </div>
       <div className="container mx-auto px-6 relative z-10">
         <div className="text-center animate-fade-in mb-2">
               <span className="text-secondary-foreground text-xl font-medium tracking-wider uppercase">
@@ -48,7 +64,7 @@ export const About = () => {
               </span>
             </h2>
 
-            <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
+            <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200 text-md">
               <p>
                 I'm a passionate software developer
                  crafting digital products . My
@@ -66,14 +82,6 @@ export const About = () => {
                 When I'm not coding, you'll find me exploring new technologies,
                 contributing to open-source projects, or sharing knowledge with
                 the developer community.
-              </p>
-            </div>
-
-            <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
-              <p className="text-lg font-medium italic text-foreground">
-                "My mission is to create digital experiences that are not just
-                functional, but truly delightful — products that users love to
-                use and developers love to maintain."
               </p>
             </div>
           </div>
