@@ -87,7 +87,7 @@ export const Hero = () => {
               <Button size="lg" href="#contact">
                 Contact Me <ArrowRight className="w-5 h-5" />
               </Button>
-              <a href="https://drive.google.com/file/d/1k1EXDtJmfcJM-cCOW0lYU0AYWbOkwBid/view"  target="_blank">
+              <a href="https://drive.google.com/file/d/11DHJrmZC-I5acZxizDhjuefPsAUF09r0/view"  target="_blank">
               <AnimatedBorderButton>
                 
                 Download CV
