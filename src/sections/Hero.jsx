@@ -13,12 +13,12 @@ const skills = [
   "React",
   "Next.js",
   "Node.js",
+  "Express.js",
   "MongoDB",
   "AWS",
   "Vercel",
   "Tailwind CSS",
   "Git",
-  "GitHub Actions",
 ];
 
 export const Hero = () => {
