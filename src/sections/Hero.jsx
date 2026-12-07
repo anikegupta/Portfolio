@@ -147,7 +147,7 @@ export const Hero = () => {
 
         {/* Skills Section */}
         <div className="mt-20 animate-fade-in animation-delay-600">
-          <p className="text-xl text-muted-foreground mb-6 text-center font-medium tracking-wider uppercase">
+          <p className="text-xl text-secondary-foreground mb-6 text-center font-medium tracking-wider uppercase">
              
             Technologies I work with
           </p>
